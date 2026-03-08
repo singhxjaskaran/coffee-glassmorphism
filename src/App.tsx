@@ -1,4 +1,3 @@
-import { Analytics } from '@vercel/analytics/react'
 import { AnimatePresence, motion } from 'framer-motion'
 import { useCoffeeStore } from './store'
 import Navigation from './components/Navigation'
@@ -53,7 +52,6 @@ export default function App() {
       {/* Ambient music toggle */}
       <AmbientMusic />
 
-      <Analytics />
     </div>
   )
 }
